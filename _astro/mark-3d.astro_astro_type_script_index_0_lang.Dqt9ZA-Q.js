@@ -1,0 +1,1 @@
+import{t as e}from"./mark3d.CmcTaC5k.js";var t=new URLSearchParams(location.search);e(document.getElementById(`c`),{still:t.has(`still`)||matchMedia(`(prefers-reduced-motion: reduce)`).matches,intro:t.has(`intro`),view:t.get(`view`)===`front`?`front`:`hero`,background:659222});

@@ -1,0 +1,1 @@
+import{t as e}from"./objects3d.D9Lq05j6.js";var t=document.querySelector(`canvas.nano`);t&&e(t)?.show(t.dataset.slug);

@@ -1,0 +1,1 @@
+import{t as e}from"./objects3d.D9Lq05j6.js";var t=document.querySelector(`canvas.nano`),n=t?e(t):null;n&&(document.querySelectorAll(`img.poster`).forEach(e=>{e.src=n.still(e.dataset.slug)}),n.show(t.dataset.slug));
